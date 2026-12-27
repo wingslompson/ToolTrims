@@ -2,7 +2,7 @@
     "advancements.adventure.shiny_tools.title": "Ferramentas brilhantes",
     "advancements.adventure.shiny_tools.description": "Enfeite uma ferramenta numa Bancada de Ferraria",
     "advancements.adventure.tools_of_all_styles.title": "A mais alta classe",
-    "advancements.adventure.tools_of_all_styles.description": "Aplique todos os moldes de ferramenteiro de: Linha, Faixas, Carga, Profundezas e Geada",
+    "advancements.adventure.tools_of_all_styles.description": "Aplique pelo menos uma vez todos os moldes de ferramenteiro de: Linha, Faixas, Carga e Geada",
 
     "template.tooltrims.applies_to": "Armas e ferramentas",
     "trim_pattern.tooltrims.linear": "Enfeite de Linha",
